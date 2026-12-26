@@ -1,4 +1,16 @@
 {
     "ServerKind": 0,
-    "OrganizationName": "Hello"
+    "OrganizationName": "Hello",
+    "ClassPlanSource": {
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/classplans.json",
+        "Version": 1
+    },
+    "TimeLayoutSource": {
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/timelayouts.json",
+        "Version": 1
+    },
+    "SubjectsSource": {
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/subjects.json",
+        "Version": 1
+    }
 }
