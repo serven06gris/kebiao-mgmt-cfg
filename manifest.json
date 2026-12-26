@@ -1,5 +1,6 @@
 {
     "ServerKind": 0,
+    "CoreVersion": "2.0.0.0",
     "OrganizationName": "",
     "ClassPlanSource": {
         "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/classplans.json",
