@@ -13,5 +13,9 @@
     "SubjectsSource": {
         "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/subjects.json?t=1",
         "Version": 1
+    },
+      "PolicySource": {
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/policy.json?t=1",
+        "Version": 1
     }
 }
