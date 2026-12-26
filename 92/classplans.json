@@ -1,563 +1,143 @@
 {
     "Name": "",
     "TimeLayouts": {},
-"ClassPlans": {
-    "22934de2-7376-45b3-8dbc-9671cf16928e": {
-      "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
-      "TimeRule": {
-        "WeekDay": 1,
-        "WeekCountDiv": 0,
-        "WeekCountDivTotal": 2,
-        "IsActive": false
-      },
-      "Classes": [
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
+    "ClassPlans": {
+        "22934de2-7376-45b3-8dbc-9671cf16928e": {
+            "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
+            "TimeRule": { "WeekDay": 1, "WeekCountDiv": 0, "WeekCountDivTotal": 1, "IsActive": false },
+            "Classes": [
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "9f0d71b7-b4da-4040-a3d5-64da7573c6dd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "7f5bab9e-bbad-4781-a4a6-545c79728267", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "44ec22d3-3dde-40e6-8eb7-a1f4cd378a04", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false }
+            ],
+            "Name": "周一",
+            "IsOverlay": false,
+            "OverlaySourceId": null,
+            "OverlaySetupTime": "2026-12-23T21:22:02.9874794+08:00",
+            "IsEnabled": true,
+            "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+            "AttachedObjects": {},
+            "IsActive": false
         },
-        {
-          "SubjectId": "9f0d71b7-b4da-4040-a3d5-64da7573c6dd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
+        "ad9dc526-3d85-4b38-895d-bbeddfa183d9": {
+            "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
+            "TimeRule": { "WeekDay": 2, "WeekCountDiv": 0, "WeekCountDivTotal": 1, "IsActive": false },
+            "Classes": [
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "d18e9906-0210-4f00-9dd6-b919f0dd8287", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false }
+            ],
+            "Name": "周二",
+            "IsOverlay": false,
+            "OverlaySourceId": null,
+            "OverlaySetupTime": "2026-12-23T21:22:37.4055914+08:00",
+            "IsEnabled": true,
+            "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+            "AttachedObjects": {},
+            "IsActive": false
         },
-        {
-          "SubjectId": "7f5bab9e-bbad-4781-a4a6-545c79728267",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
+        "26b41ea8-9a8c-4809-bf25-574ed26a4405": {
+            "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
+            "TimeRule": { "WeekDay": 3, "WeekCountDiv": 0, "WeekCountDivTotal": 1, "IsActive": false },
+            "Classes": [
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "92e0bd12-2058-42e9-8001-8bb473705f2c", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false }
+            ],
+            "Name": "周三",
+            "IsOverlay": false,
+            "OverlaySourceId": null,
+            "OverlaySetupTime": "2026-12-23T21:22:40.1640493+08:00",
+            "IsEnabled": true,
+            "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+            "AttachedObjects": {},
+            "IsActive": false
         },
-        {
-          "SubjectId": "44ec22d3-3dde-40e6-8eb7-a1f4cd378a04",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
+        "7baf9168-4c65-40f6-b75b-caec0153e289": {
+            "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
+            "TimeRule": { "WeekDay": 4, "WeekCountDiv": 0, "WeekCountDivTotal": 1, "IsActive": false },
+            "Classes": [
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "d18e9906-0210-4f00-9dd6-b919f0dd8287", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false }
+            ],
+            "Name": "周四",
+            "IsOverlay": false,
+            "OverlaySourceId": null,
+            "OverlaySetupTime": "2026-12-23T21:22:42.5567633+08:00",
+            "IsEnabled": true,
+            "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+            "AttachedObjects": {},
+            "IsActive": false
         },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
+        "a1b64a9c-d5d5-43a0-9899-5657bb55aefe": {
+            "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
+            "TimeRule": { "WeekDay": 5, "WeekCountDiv": 0, "WeekCountDivTotal": 1, "IsActive": false },
+            "Classes": [
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "9f0d71b7-b4da-4040-a3d5-64da7573c6dd", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "ec20dbf0-d510-420c-906b-c3bdcad900f5", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "44ec22d3-3dde-40e6-8eb7-a1f4cd378a04", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "cf251cd8-2aab-4aa1-8211-50f4e6919a3d", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false },
+                { "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9", "IsChangedClass": false, "IsEnabled": true, "AttachedObjects": {}, "IsActive": false }
+            ],
+            "Name": "周五",
+            "IsOverlay": false,
+            "OverlaySourceId": null,
+            "OverlaySetupTime": "2026-12-23T21:22:45.584557+08:00",
+            "IsEnabled": true,
+            "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+            "AttachedObjects": {},
+            "IsActive": false
         }
-      ],
-      "Name": "周一",
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "OverlaySetupTime": "2026-12-23T21:22:02.9874794+08:00",
-      "IsEnabled": true,
-      "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
     },
-    "ad9dc526-3d85-4b38-895d-bbeddfa183d9": {
-      "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
-      "TimeRule": {
-        "WeekDay": 2,
-        "WeekCountDiv": 0,
-        "WeekCountDivTotal": 2,
-        "IsActive": false
-      },
-      "Classes": [
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "d18e9906-0210-4f00-9dd6-b919f0dd8287",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        }
-      ],
-      "Name": "周二",
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "OverlaySetupTime": "2026-12-23T21:22:37.4055914+08:00",
-      "IsEnabled": true,
-      "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
+    "Subjects": {},
+    "IsOverlayClassPlanEnabled": true,
+    "OverlayClassPlanId": null,
+    "TempClassPlanId": null,
+    "TempClassPlanSetupTime": "2026-12-23T21:13:46.4449813+08:00",
+    "ClassPlanGroups": {
+        "acaf4ef0-e261-4262-b941-34ea93cb4369": { "Name": "默认", "IsGlobal": false, "IsActive": false },
+        "00000000-0000-0000-0000-000000000000": { "Name": "全局课表群", "IsGlobal": true, "IsActive": false }
     },
-    "26b41ea8-9a8c-4809-bf25-574ed26a4405": {
-      "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
-      "TimeRule": {
-        "WeekDay": 3,
-        "WeekCountDiv": 0,
-        "WeekCountDivTotal": 2,
-        "IsActive": false
-      },
-      "Classes": [
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "92e0bd12-2058-42e9-8001-8bb473705f2c",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        }
-      ],
-      "Name": "周三",
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "OverlaySetupTime": "2026-12-23T21:22:40.1640493+08:00",
-      "IsEnabled": true,
-      "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
-    },
-    "7baf9168-4c65-40f6-b75b-caec0153e289": {
-      "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
-      "TimeRule": {
-        "WeekDay": 4,
-        "WeekCountDiv": 0,
-        "WeekCountDivTotal": 2,
-        "IsActive": false
-      },
-      "Classes": [
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "d18e9906-0210-4f00-9dd6-b919f0dd8287",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "0ed2307b-4d9b-48fa-97ed-94bd2213c84e",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a4a76e77-29d8-4103-882c-2f4c9d1e8077",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        }
-      ],
-      "Name": "周四",
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "OverlaySetupTime": "2026-12-23T21:22:42.5567633+08:00",
-      "IsEnabled": true,
-      "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
-    },
-    "a1b64a9c-d5d5-43a0-9899-5657bb55aefe": {
-      "TimeLayoutId": "a8171c7d-5ed3-47cb-b077-7c990af16b86",
-      "TimeRule": {
-        "WeekDay": 5,
-        "WeekCountDiv": 0,
-        "WeekCountDivTotal": 2,
-        "IsActive": false
-      },
-      "Classes": [
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "3bbed0c0-bcf3-4dfe-a78d-5da9b02cf8bd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "97d0bf3f-137f-4f8a-87d6-ff387063bbd3",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "9f0d71b7-b4da-4040-a3d5-64da7573c6dd",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "1154d452-5ede-4194-b4dd-cb40c956c8ed",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "ec20dbf0-d510-420c-906b-c3bdcad900f5",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "44ec22d3-3dde-40e6-8eb7-a1f4cd378a04",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "cf251cd8-2aab-4aa1-8211-50f4e6919a3d",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "a736a964-d64e-47ca-a799-f70d1216f9d9",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        }
-      ],
-      "Name": "周五",
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "OverlaySetupTime": "2026-12-23T21:22:45.584557+08:00",
-      "IsEnabled": true,
-      "AssociatedGroup": "acaf4ef0-e261-4262-b941-34ea93cb4369",
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
-          }
-
-    },
-    "Subjects": {}
+    "SelectedClassPlanGroupId": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+    "TempClassPlanGroupId": null,
+    "TempClassPlanGroupExpireTime": "2026-12-23T21:13:46.4449925+08:00",
+    "IsTempClassPlanGroupEnabled": false,
+    "TempClassPlanGroupType": 1,
+    "Id": "7dd88f2c-91f2-49af-9e98-9071ce7a2857",
+    "OrderedSchedules": {},
+    "IsActive": false
 }
