@@ -3,15 +3,15 @@
     "CoreVersion": "2.0.0.0",
     "OrganizationName": "",
     "ClassPlanSource": {
-        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/classplans.json",
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/classplans.json?t=1",
         "Version": 1
     },
     "TimeLayoutSource": {
-        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/timelayouts.json",
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/timelayouts.json?t=1",
         "Version": 1
     },
     "SubjectsSource": {
-        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/subjects.json",
+        "Value": "https://gh-proxy.org/https://raw.githubusercontent.com/serven06gris/kebiao-mgmt-cfg/master/subjects.json?t=1",
         "Version": 1
     }
 }
