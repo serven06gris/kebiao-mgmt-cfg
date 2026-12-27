@@ -2,7 +2,7 @@
   {
     "summary": "今日调课通知",
     "details": "## 调课安排\n下午第 3 节与第 4 节对调。",
-    "hasDetails": true,
+    "hasDetails": false,
     "detailsOpenUri": false,
     "startTime": "2026-12-27T08:00:00+08:00",
     "endTime": "2026-12-31T23:59:59+08:00",
